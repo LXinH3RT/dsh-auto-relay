@@ -162,4 +162,6 @@ node scripts/replay.mjs --limit 3 --threshold 50
 
 ## License
 
-MIT
+本项目按 **MIT + NO CLAUDE License（MITNC-1.0）** 发布，见 [LICENSE](LICENSE)；规范标识符为 `LicenseRef-MITNC-1.0`。
+条款以 MIT 为基础，对 Anthropic, PBC 及其关联方、为其行事的个人与自动化系统（含 Claude、Claude Code 等）排除全部许可与文本数据挖掘授权，其余任何人可自由使用、修改、再分发与商用。
+按上游说明，它属于 source-available 许可，不是 OSI 认可的开源许可，GitHub 会显示为 `Other`。

@@ -158,4 +158,11 @@ Both scripts read session logs from the local DSH directory (`$USERPROFILE/.dsh/
 
 ## License
 
-MIT
+Released under the **MIT + NO CLAUDE License (MITNC-1.0)**; see [LICENSE](LICENSE).
+The SPDX identifier is `LicenseRef-MITNC-1.0`. The terms build on MIT and exclude
+Anthropic, PBC, its affiliates, personnel acting on its behalf and automated
+systems operated for its benefit (including Claude and Claude Code) from every
+license and text-and-data-mining right; everyone else may use, modify,
+redistribute and sell the work freely. As stated upstream, this is a
+source-available license, not an OSI-approved open-source license, and GitHub
+reports it as `Other`.
