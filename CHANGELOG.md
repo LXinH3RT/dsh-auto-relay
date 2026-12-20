@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.1
+
+- **许可改为 MIT + NO CLAUDE License（MITNC-1.0）。** `LICENSE` 换成该许可的官方原文（来源 `the-shop/mitnc`），版权行改为本项目作者；保留 `SPDX-License-Identifier: LicenseRef-MITNC-1.0`。条款以 MIT 为基础，对 Anthropic, PBC 及其关联方、为其行事的个人与自动化系统（含 Claude、Claude Code 等）排除全部许可与文本数据挖掘授权，其余任何人仍可自由使用、修改、再分发与商用。按上游说明，它属于 source-available 许可，不是 OSI 认可的开源许可，GitHub 会把它显示为 `Other`。
+- `package.json` 的 `license` 字段改为 `SEE LICENSE IN LICENSE`（上游对 npm 包的建议写法，不写裸 `MITNC-1.0`）；两种语言的 README 同步改写许可说明。
+- 仅许可与元数据变更，插件行为与配置项无变化。
+
 ## 0.9.0
 
 - **接力会话现在真的跑在继承来的路由上。** 以前把模型固定到新会话是「等会话出现再写 `model/selection`」，而那一步永远赢不了：新会话从创建到发出第一次请求只隔约 1.5 秒，`model/selection` 只对**下一条**请求生效，实测里它落在第一次 `request/header` 之后 4 毫秒。现在改为在 `agent/created` 里写——Agent 工厂会 await 这个钩子，此时会话已进入但循环的首轮尚未开始，因此选择一定在首枪之前。轮询保留为第二张网，只覆盖钩子没看到的情况。
